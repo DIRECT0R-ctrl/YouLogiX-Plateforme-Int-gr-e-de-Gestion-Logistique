@@ -10,7 +10,7 @@ from app.modules.colis.models import Colis, HistoriqueStatut  # noqa: F401
 from app.modules.destinataires.models import Destinataire  # noqa: F401
 from app.modules.livreur.models import Livreur  # noqa: F401
 from app.modules.zones.models import Zone  # noqa: F401
-
+from app.modules.utilisateurs.models import Utilisateur  # noqa: F401
 
 config = context.config
 settings = get_settings()

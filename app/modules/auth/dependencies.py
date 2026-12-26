@@ -49,4 +49,44 @@ def require_roles(*roles: Role):
             )
         return current_user
 
+    YouLogiX - Plateforme - Int - gr - e - de - Gestion - Logistique
+    main  ? ❯ git
+    add
+    app / requirements.txt
+    migrations / versions /.env.example & & git
+    commit - m
+    "feat(auth): implement authentication and JWT security foundation" & & git
+    push
+    origin
+    main
+    On
+    branch
+    main
+    Your
+    branch is up
+    to
+    date
+    with 'origin/main'.
+
+    Changes
+    not staged
+    for commit:
+        (use "git add <file>..." to update what will be committed)
+        (use "git restore <file>..." to discard changes in working directory)
+        modified:.idea / YouLogiX - Plateforme - Int - gr - e - de - Gestion - Logistique.iml
+        modified: README.md
+        modified: migrations / env.py
+
+
+Untracked
+files:
+(use "git add <file>..." to include in what will be committed)
+.idea / misc.xml
+
+no
+changes
+added
+to
+commit(use
+"git add" and / or "git commit -a")
     return role_checker
