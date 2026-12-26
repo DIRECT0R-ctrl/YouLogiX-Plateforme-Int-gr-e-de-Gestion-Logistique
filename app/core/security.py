@@ -1,0 +1,36 @@
+from datetime import datetime, timedelta, timezone
+
+import jwt
+from pwdlib import PasswordHash
+
+from app.core.config import get_settings, Settings
+
+password_hash = PasswordHash.recommended()
+settings= get_settings()
+def hash_password(password:str) ->str:
+    return password_hash.hash(password)
+
+def verify_password(password:str, hashed_password:str) -> bool:
+    return password_hash.verify(password, hashed_password)
+
+def create_access_token(user_id: int, role:str) -> str:
+    expire_at = datetime.now(timezone.utc) + timedelta(minutes=30)
+
+    playload = {
+        "sub": str(user_id),
+        "role": role,
+        "exp": expire_at,
+    }
+
+    return jwt.encode(
+        playload,
+        settings.jwt_secret_key,
+        algorithm=settings.jwt_algorithm,
+    )
+
+def decode_access_token(token:str) -> dict:
+    return jwt.decode(
+        token,
+        settings.jwt_secret_key,
+        algorithms=[settings.jwt_algorithm],
+    )

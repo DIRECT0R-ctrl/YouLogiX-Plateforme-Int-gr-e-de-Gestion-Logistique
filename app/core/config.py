@@ -7,6 +7,9 @@ class Settings(BaseSettings):
     app_name: str = "YouLogiX API"
     debug: bool = False
     database_url: str
+    jwt_secret_key: str
+    jwt_algorithm: str
+    jwt_access_token_expire_minutes: int = 30
     chatbot_api_url: str | None = None
     chatbot_api_key: str | None = None
 
